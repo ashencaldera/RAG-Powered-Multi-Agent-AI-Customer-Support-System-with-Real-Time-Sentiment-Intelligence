@@ -1,0 +1,102 @@
+# TechStore Support — Frequently Asked Questions
+
+## Refund & Return Policy
+
+**Q: What is your return policy?**
+A: We accept returns within 30 days of purchase for all eligible items. Items must be in original condition with all packaging. Digital products and software licenses are non-refundable once activated.
+
+**Q: How long does a refund take?**
+A: Refunds are processed within 3-5 business days after we receive the returned item. Credit card refunds typically appear within 5-10 business days depending on your bank.
+
+**Q: Can I exchange an item instead of getting a refund?**
+A: Yes! Exchanges are available within 30 days of purchase. You can exchange for the same item in a different size/color or for store credit to use on a future purchase.
+
+**Q: What items cannot be returned?**
+A: The following items cannot be returned: opened software, digital download codes, customized/personalized items, hazardous materials, and items marked "Final Sale."
+
+---
+
+## Payment & Billing
+
+**Q: What payment methods do you accept?**
+A: We accept Visa, Mastercard, American Express, Discover, PayPal, Apple Pay, Google Pay, and bank transfers for orders over $500.
+
+**Q: Why was my payment declined?**
+A: Payments can be declined for several reasons: insufficient funds, incorrect card details, billing address mismatch, or fraud protection holds. Try: (1) double-check your card number and expiry, (2) ensure billing address matches your card's address, (3) contact your bank to authorize the transaction.
+
+**Q: I was charged twice for the same order. What do I do?**
+A: Duplicate charges can occur due to payment processing errors. Please contact support immediately with your order number. We will investigate and issue a full refund for the duplicate charge within 24-48 hours.
+
+**Q: Can I pay in installments?**
+A: Yes! We offer Klarna and Afterpay for orders between $50-$2000. Select the installment option at checkout. 0% interest for 4 payments over 6 weeks.
+
+---
+
+## Shipping & Delivery
+
+**Q: How long does standard shipping take?**
+A: Standard shipping takes 5-7 business days within the US. Expedited shipping (2-3 days) and overnight shipping are available at checkout for an additional fee.
+
+**Q: Do you ship internationally?**
+A: Yes, we ship to over 50 countries. International shipping typically takes 10-21 business days. Import duties and taxes are the customer's responsibility.
+
+**Q: My package shows delivered but I haven't received it.**
+A: First, check with neighbors and building management. Then wait 24 hours as carriers sometimes mark packages as delivered early. If still missing after 24 hours, contact support with your order number and we'll file a carrier claim and ship a replacement.
+
+**Q: Can I change my shipping address after ordering?**
+A: Address changes are possible within 1 hour of order placement. After that, the order enters our fulfillment system and changes cannot be made. Contact support immediately if needed.
+
+---
+
+## Account & Access
+
+**Q: How do I reset my password?**
+A: Click "Forgot Password" on the login page. Enter your email address and we'll send a reset link within 2 minutes. The link expires after 30 minutes for security.
+
+**Q: My account has been suspended. Why?**
+A: Accounts may be suspended due to: unusual activity, multiple failed payment attempts, policy violations, or fraud prevention. Contact support with your account email to appeal.
+
+**Q: How do I enable two-factor authentication?**
+A: Go to Account Settings → Security → Enable 2FA. We support authenticator apps (Google Authenticator, Authy) and SMS verification. Highly recommended for account security.
+
+**Q: Can I have multiple users on one account?**
+A: Business accounts support up to 10 sub-users. Personal accounts are single-user only. Upgrade to a Business account in Account Settings → Plan.
+
+---
+
+## Technical Support
+
+**Q: The website/app is not loading. What should I do?**
+A: Try these steps: (1) Clear browser cache and cookies, (2) Try a different browser or incognito mode, (3) Check our status page at status.techstore.com, (4) Disable browser extensions, (5) Try a different network (mobile data vs WiFi).
+
+**Q: I'm getting a checkout error.**
+A: Checkout errors are usually caused by: expired session (refresh the page), invalid promo code, out-of-stock item in cart, or payment processing issue. Clear your cart and try again. If the issue persists, contact support with a screenshot of the error.
+
+**Q: The mobile app keeps crashing.**
+A: Try these fixes: (1) Force close and reopen the app, (2) Update the app to the latest version, (3) Clear app cache in device settings, (4) Uninstall and reinstall the app. If crashing continues, report the issue to support with your device model and OS version.
+
+---
+
+## Orders & Tracking
+
+**Q: How do I track my order?**
+A: Once your order ships, you'll receive a tracking email with a tracking number. You can also track orders in your account under "Order History." Tracking updates every 4-6 hours.
+
+**Q: I need to cancel my order.**
+A: Orders can be cancelled within 1 hour of placement for a full refund. After 1 hour, if the order hasn't shipped, we may still be able to cancel — contact support immediately. Once shipped, you'll need to initiate a return after delivery.
+
+**Q: Part of my order is missing.**
+A: Multi-item orders sometimes ship in separate packages. Check your tracking email for multiple tracking numbers. If all packages have arrived and an item is still missing, contact support within 7 days with your order number.
+
+---
+
+## Promotions & Discounts
+
+**Q: My promo code isn't working.**
+A: Promo codes may fail if: the code has expired, it doesn't apply to items in your cart, the minimum order amount isn't met, or you're trying to apply multiple codes (only one allowed). Check the terms of the promotion.
+
+**Q: Do you price match?**
+A: Yes! We price match identical products from major authorized retailers. Contact support with a link to the lower price and we'll match it, plus give you an additional 5% off.
+
+**Q: When is your next sale?**
+A: We run major sales during Black Friday, Cyber Monday, Memorial Day, and Labor Day weekends. Sign up for our email newsletter to get exclusive early access to deals.

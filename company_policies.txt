@@ -1,0 +1,166 @@
+# TechStore — Company Policies & Service Standards
+
+## Customer Service Standards
+
+### Response Time Commitments
+- Live chat: First response within 2 minutes during business hours (9am-9pm EST, Mon-Sat)
+- Email support: Response within 4 business hours
+- Phone support: Average wait time under 3 minutes
+- After-hours: AI support available 24/7; human escalation next business day
+
+### Business Hours
+- Monday–Friday: 8:00 AM – 10:00 PM EST
+- Saturday: 9:00 AM – 8:00 PM EST
+- Sunday: 11:00 AM – 6:00 PM EST
+- Major holidays: Limited support, AI only
+
+---
+
+## Privacy & Data Policy
+
+### Data We Collect
+- Account information (name, email, address)
+- Purchase history and transaction data
+- Device and browser information for security
+- Support conversation history (retained 2 years)
+
+### Data We Do NOT Collect
+- Full payment card numbers (only last 4 digits stored)
+- Social security numbers
+- Biometric data
+- Precise GPS location without consent
+
+### Data Deletion
+Customers may request complete data deletion by emailing privacy@techstore.com. Deletion is processed within 30 days. Note: transaction records may be retained for 7 years per tax compliance requirements.
+
+---
+
+## Security Policy
+
+### Account Security
+- Passwords must be minimum 8 characters with at least one number and one special character
+- Accounts are automatically locked after 5 failed login attempts
+- Lock duration: 15 minutes for first lockout, 1 hour for subsequent lockouts within 24 hours
+- Suspicious activity triggers automatic email notification
+
+### Two-Factor Authentication (2FA)
+- Optional but strongly recommended for all accounts
+- Required for business accounts with spending limits over $5,000/month
+- Supported methods: TOTP authenticator apps, SMS (less secure), hardware keys
+
+### Payment Security
+- All transactions use TLS 1.3 encryption
+- We are PCI-DSS Level 1 compliant
+- 3D Secure authentication enabled for high-risk transactions
+- Chargeback protection for all customers
+
+---
+
+## Accessibility Policy
+
+TechStore is committed to making our services accessible to all customers.
+
+- Website meets WCAG 2.1 AA standards
+- Screen reader compatible throughout
+- High contrast mode available in account settings
+- Large text mode available
+- Keyboard navigation fully supported
+- Customer service agents trained in accessibility needs
+
+For accessibility-specific support: accessibility@techstore.com
+
+---
+
+## Environmental Policy
+
+### Sustainable Packaging
+- 95% of packaging is recyclable or compostable as of 2024
+- We eliminated single-use plastic in all shipments
+- Packaging is right-sized to minimize material waste
+
+### Carbon Offset
+- All Standard shipping is carbon-neutral via certified offset programs
+- Premium "Green Express" shipping option available (100% renewable energy carriers)
+
+### Product Take-Back Program
+- Free recycling for any electronics purchased from TechStore
+- Drop-off points at 2,000+ partner locations nationwide
+- Mail-in recycling kit available for $5 (includes return label)
+
+---
+
+## Wholesale & Business Accounts
+
+### Eligibility
+Business accounts are available to registered businesses with a valid EIN/tax ID.
+
+### Benefits
+- Volume pricing: 5–30% off depending on category and volume
+- Dedicated account manager for orders over $50,000/year
+- Net-30 payment terms available (after credit approval)
+- Priority shipping included at no extra cost
+- Custom invoicing and PO support
+
+### How to Apply
+Submit a business account application at techstore.com/business with:
+- Business name and tax ID
+- Estimated annual spend
+- Primary contact information
+
+Approval typically within 2 business days.
+
+---
+
+## Warranty Information
+
+### Standard Manufacturer Warranty
+All products come with the manufacturer's standard warranty. Duration varies by product:
+- Electronics: typically 1 year parts and labor
+- Accessories: typically 90 days
+- Refurbished products: 90-day limited warranty
+
+### TechStore Extended Protection Plan
+- Available for purchase within 30 days of product purchase
+- Covers: accidental damage, power surges, mechanical breakdown
+- Does NOT cover: theft, intentional damage, cosmetic damage
+- Claims: file at techstore.com/warranty or call warranty hotline
+- Deductible: $0 for first claim, $50 for subsequent claims within 12 months
+
+### Warranty Claim Process
+1. Contact support with proof of purchase and description of issue
+2. Receive a Return Merchandise Authorization (RMA) number
+3. Ship product to our service center (prepaid label provided)
+4. Receive repaired or replaced item within 7-10 business days
+
+---
+
+## Pricing Policy
+
+### Price Guarantee
+We offer a 14-day price match guarantee. If the price drops on any item you purchased within 14 days, contact support and we'll refund the difference.
+
+### Pricing Errors
+In the event of a pricing error on our website, TechStore reserves the right to cancel orders placed at the incorrect price. We will notify customers immediately and offer either: (a) the option to purchase at the correct price, or (b) a full refund.
+
+### Sale Pricing
+- Sale prices apply during the advertised sale period only
+- Rain checks are not available
+- Items purchased before a sale begins are eligible for price adjustment within 48 hours of the sale start
+
+---
+
+## Subscription Services
+
+### TechStore+ Membership ($9.99/month or $89/year)
+Benefits include:
+- Free standard shipping on all orders (no minimum)
+- 10% off all accessories
+- Early access to sales (24 hours before public)
+- Priority customer support queue
+- Free extended return window: 60 days instead of 30
+
+### Cancellation
+TechStore+ subscriptions can be cancelled at any time. Access continues until the end of the current billing period. No refunds for partial months.
+
+### Auto-Renewal
+Subscriptions auto-renew unless cancelled at least 24 hours before the renewal date. Email reminders are sent 7 days and 1 day before renewal.
